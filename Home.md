@@ -7,4 +7,5 @@ Welcome to the Sosofly wiki!
 [1]: https://github.com/isaac-owens/Sosofly/wiki/MVP-List
 
 [Database Schema][2]
-[2]: 
+
+[2]: https://github.com/isaac-owens/Sosofly/wiki/Sosofly-Database-Schema
