@@ -6,5 +6,5 @@ Sosofly Design Docs...
 
 [Project Schema][2]
 
-[1]:
+[1]: https://github.com/isaac-owens/Sosofly/wiki/MVP-List
 [2]: 
