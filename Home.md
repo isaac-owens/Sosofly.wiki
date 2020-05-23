@@ -1,6 +1,6 @@
 Welcome to the Sosofly wiki!
 
-Sosofly Design Docs...
+## Sosofly Design Docs...
 
 [MVP List][1]
 
