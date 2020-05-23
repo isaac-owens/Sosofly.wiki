@@ -8,4 +8,4 @@ Welcome to the Sosofly wiki!
 
 [Database Schema][2]
 
-[2]: https://github.com/isaac-owens/Sosofly/wiki/Sosofly-Database-Schema
+[2]: https://github.com/isaac-owens/Sosofly/wiki/Database-Schema
