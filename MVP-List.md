@@ -10,6 +10,7 @@
 * User cannot create playlists, follow/unfollow, like/unlike unless logged in
 * User can create playlists, follow/unfollow, like/unlike if logged in
 * If not logged in, attempt to create playlists, follow/unfollow, like/unlike will prompt user to sign in
+* Demo User 
 
 ***
 
