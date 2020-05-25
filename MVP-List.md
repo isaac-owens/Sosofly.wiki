@@ -3,7 +3,7 @@
 
 ----------
 
-### Basic User Authorization
+### Basic User Authorization (.5 Day)
 * New users can sign up
 * Successful sign up automatically signs in user
 * User can sign in/ sign out
@@ -13,7 +13,7 @@
 
 ***
 
-### Song/Playlist CRUD
+### Song/Playlist CRUD (1.5 Days)
 * Add a song to user playlist 
 * Remove a song from user playlist
 * Edit playlist name 
@@ -23,7 +23,7 @@
 
 ***
 
-### Search
+### Search (2 Days)
 * Find a playlist from user playlist collection
 * Find other users
 * Find playlists in other users' playlist collection
@@ -32,7 +32,7 @@
 
 ***
 
-### Continuous play while navigating site
+### Continuous play while navigating site (2.5 Days)
 * Play a song uninterrupted while
   - Using search functionality
   - Expanding and closing playlist information
@@ -48,7 +48,7 @@
   - follow
 ***
 
-### Following playlists/Friending users
+### Following playlists/Friending users (2 Day)
 * Keep a record of followed users
 * Unfollow a user if following
 * Keep a record of followed playlists
@@ -58,7 +58,7 @@
 * Display how many users are following a playlist or artist
 ***
 
-### Liking Tracks/Albums
+### Liking Tracks/Albums (1 Day)
 * Keep a record of tracks user has liked
 * Keep a record of albums user has liked
 * An icon marker will show tracks/albums that are liked when track/album information is displayed
@@ -67,4 +67,5 @@
 * Radio (shuffle play)
 * Live sidebar showing logged in friends and what they are currently listening to
 * Playlist recommendations based on currently playing song
+* Day to Day summary of listening patterns
 ***
