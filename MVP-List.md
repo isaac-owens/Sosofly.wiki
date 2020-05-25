@@ -7,9 +7,9 @@
 * New users can sign up
 * Successful sign up automatically signs in user
 * User can sign in/ sign out
-* User cannot create playlists, follow, or unfollow unless logged in
-* User can create playlists, follow, or unfollow if logged in
-* If not logged in, attempt to create playlists, follow, or unfollow will prompt a sign in
+* User cannot create playlists, follow/unfollow, like/unlike unless logged in
+* User can create playlists, follow/unfollow, like/unlike if logged in
+* If not logged in, attempt to create playlists, follow/unfollow, like/unlike will prompt user to sign in
 
 ***
 
@@ -35,9 +35,17 @@
 ### Continuous play while navigating site
 * Play a song uninterrupted while
   - Using search functionality
-  - Expanding and Closing playlists
+  - Expanding and closing playlist information
   - Checking track information from a different song
-
+* Playbar remains across bottom of screen if music is playing
+* Playbar functionality 
+  - next track, 
+  - previous track, 
+  - play, 
+  - pause, 
+  - volume adjust
+  - like
+  - follow
 ***
 
 ### Following playlists/Friending users
@@ -47,8 +55,13 @@
 * Unfollow a user's playlist(s) if following
 * Keep track of users who have followed user's playlists
 * Keep track of users who have followed user
-
+* Display how many users are following a playlist or artist
 ***
+
+### Liking Tracks/Albums
+* Keep a record of tracks user has liked
+* Keep a record of albums user has liked
+* An icon marker will show tracks/albums that are liked when track/album information is displayed
 
 ### Bonus
 * Radio (shuffle play)
