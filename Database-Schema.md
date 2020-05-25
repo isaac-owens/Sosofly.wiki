@@ -20,6 +20,8 @@ column name | data type | options
 `img_url`|string|optional:true
 `followable`|references|polymorphic: true
 `likeable`|references|polymorphic: true
+`created_at`|datetime
+`updated_at`|datetime
 
 # Tracks
 column name | data type | options
@@ -29,6 +31,8 @@ column name | data type | options
 `playlist_id`|integer|null: false, indexed
 `album_id`|integer|null: false, indexed
 `likeable`|references|polymorphic: true
+`created_at`|datetime
+`updated_at`|datetime
 
 # Albums
 column name | data type | options
@@ -38,6 +42,8 @@ column name | data type | options
 `artist_id`|integer|null: false, indexed
 `year`|integer|optional: true
 `likeable`|references|polymorphic: true
+`created_at`|datetime
+`updated_at`|datetime
 
 # Artists
 column name | data type | options
@@ -45,3 +51,5 @@ column name | data type | options
 `id`|integer|primary key
 `name`|string|null: false
 `followable`|references|polymorphic: true
+`created_at`|datetime
+`updated_at`|datetime
