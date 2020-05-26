@@ -9,8 +9,6 @@ column name | data type | options
 `created_at`|datetime
 `updated_at`|datetime
 
-(t.references `followable` polymorphic: true)
-
 # Playlists
 column name | data type | options
 ---|---|---
@@ -21,21 +19,22 @@ column name | data type | options
 `created_at`|datetime
 `updated_at`|datetime
 
-(t.references `followable` polymorphic: true)
-
-(t.references `likeable` polymorphic: true)
-
 # Tracks
 column name | data type | options
 ---|---|---
 `id`|integer|primary key
 `title`|string|null: false
-`playlist_id`|integer|null: false, indexed
 `album_id`|integer|null: false, indexed
 `created_at`|datetime
 `updated_at`|datetime
 
-(t.references `likeable` polymorphic: true)
+# Artists
+column name | data type | options
+---|---|---
+`id`|integer|primary key
+`name`|string|null: false
+`created_at`|datetime
+`updated_at`|datetime
 
 # Albums
 column name | data type | options
@@ -47,13 +46,26 @@ column name | data type | options
 `created_at`|datetime
 `updated_at`|datetime
 
-(t.references `likeable` polymorphic: true)
-# Artists
+# Likes
 column name | data type | options
 ---|---|---
-`id`|integer|primary key
-`name`|string|null: false
+`id`|integer|null: false
+`liker_id`|integer|null: false, indexed
+`likeable_id|integer|null: false, indexed
+`likeable_type|string|null: false
 `created_at`|datetime
 `updated_at`|datetime
 
-(t.references `followable` polymorphic: true)
+# Follows
+column name | data type | options
+---|---|---
+`id`|integer|null: false
+`follower_id`|integer|null: false, indexed
+`followable_id`|integer|null: false, indexed
+`followable_type`|integer|null: false, indexed
+
+# Added_Tracks
+column name | data type | options
+---|---|---
+`playlist_id`|integer|null: false
+`track_id`|integer|null: false
