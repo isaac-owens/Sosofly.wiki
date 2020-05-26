@@ -69,4 +69,6 @@
 * Live sidebar showing logged in friends and what they are currently listening to
 * Playlist recommendations based on currently playing song
 * Day to Day summary of listening patterns
+* Add auto-fill/debouncing to search functionality
+
 ***
