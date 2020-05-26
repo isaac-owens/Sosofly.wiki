@@ -55,6 +55,8 @@
 * Keep a record of followed playlists
 * Unfollow a user's playlist(s) if following
 * Keep track of users who have followed user's playlists
+* Unfollow an artist if following
+* Keep a record of followed artists
 * Keep track of users who have followed user
 * Display how many users are following a playlist or artist
 ***
