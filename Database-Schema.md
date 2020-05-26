@@ -22,6 +22,7 @@ column name | data type | options
 `updated_at`|datetime
 
 (t.references `followable` polymorphic: true)
+
 (t.references `likeable` polymorphic: true)
 
 # Tracks
