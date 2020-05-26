@@ -6,9 +6,10 @@ column name | data type | options
 `email`|string|null: false
 `password_digest`|string|null: false 
 `session_token`|string|null: false
-`followable`|references|polymorphic: true
 `created_at`|datetime
 `updated_at`|datetime
+
+(t.references `followable` polymorphic: true)
 
 # Playlists
 column name | data type | options
@@ -17,11 +18,11 @@ column name | data type | options
 `user_id`|integer|null: false, indexed
 `title`|string|null: false
 `description`|text|optional: true
-`img_url`|string|optional:true
-`followable`|references|polymorphic: true
-`likeable`|references|polymorphic: true
 `created_at`|datetime
 `updated_at`|datetime
+
+(t.references `followable` polymorphic: true)
+(t.references `likeable` polymorphic: true)
 
 # Tracks
 column name | data type | options
@@ -30,9 +31,10 @@ column name | data type | options
 `title`|string|null: false
 `playlist_id`|integer|null: false, indexed
 `album_id`|integer|null: false, indexed
-`likeable`|references|polymorphic: true
 `created_at`|datetime
 `updated_at`|datetime
+
+(t.references `likeable` polymorphic: true)
 
 # Albums
 column name | data type | options
@@ -41,15 +43,16 @@ column name | data type | options
 `title`|string|null: false
 `artist_id`|integer|null: false, indexed
 `year`|integer|optional: true
-`likeable`|references|polymorphic: true
 `created_at`|datetime
 `updated_at`|datetime
 
+(t.references `likeable` polymorphic: true)
 # Artists
 column name | data type | options
 ---|---|---
 `id`|integer|primary key
 `name`|string|null: false
-`followable`|references|polymorphic: true
 `created_at`|datetime
 `updated_at`|datetime
+
+(t.references `followable` polymorphic: true)
