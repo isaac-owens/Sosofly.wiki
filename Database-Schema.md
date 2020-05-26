@@ -13,7 +13,7 @@ column name | data type | options
 column name | data type | options
 ---|---|---
 `id`|integer|primary key
-`user_id`|integer|null: false, indexed
+`creator_id`|integer|null: false, indexed
 `title`|string|null: false
 `description`|text|optional: true
 `created_at`|datetime
