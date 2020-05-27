@@ -7,7 +7,7 @@
         username: "isaac_owens832",
         createdPlaylistsIds: [11, 12],
         likedSongsIds: [21, 34, 23, 22, 37, 25, 26, 29], 
-        likedAlbumIds: [41, 42, 43] 
+        likedAlbumIds: [41, 42, 43], 
         followerIds: [2, 3],  # Users following current user
         followedArtistsIds: [31, 36],  # Artists current user is following
         followedPlaylists: [12]  # Playlists current user is following
@@ -17,7 +17,7 @@
         username: "hunter_2",
         createdPlaylistsIds: [13],
         likedSongsIds: [25,29, 31, 35, 32, 33],
-        likedAlbumIds: [42]
+        likedAlbumIds: [42],
         followerIds: [1, 3],
         followedArtistsIds: [32],
         followedPlaylists: []
@@ -27,7 +27,7 @@
         username: "test_2020",
         createdPlaylistsIds: [14],
         likedSongsIds: [23, 22, 30, 29, 28, 21, 33, 35],
-        likedAlbumIds: [43, 41]
+        likedAlbumIds: [43, 41],
         followerIds: [1, 2],
         followedArtistsIds: [33, 35],
         followedPlaylists: [13, 14]
@@ -46,24 +46,24 @@
         id: 12,
         creator_id: 1,
         title: "The Groove Connection",
-        description: "Sit back and relax while these groove ballads take you away.  Taking your time never felt so good."
-        followerIds: [3]
+        description: "Sit back and relax while these groove ballads take you away.  Taking your time never felt so good.",
+        followerIds: [3],
         likerIds: [2, 3]
       },
       13: {
         id: 13,
         creator_id: 2,
         title: "Break Beats for your lyfe!",
-        description: "Needing an energetic kick?  These break beats are sure to get your toes tingling and blood p-p-pumping!"
-        followerIds: [1, 3]
+        description: "Needing an energetic kick?  These break beats are sure to get your toes tingling and blood p-p-pumping!",
+        followerIds: [1, 3],
         likerIds: [1, 3]
       },
       14: {
         id: 14,
         creator_id: 3,
         title: "Classic Jazz",
-        description: "Hits from Jazz greats like Charlie Parker, Charles Mingus, Alice Coltrane, and much much more. Can you dig?"
-        followerIds: [1, 2]
+        description: "Hits from Jazz greats like Charlie Parker, Charles Mingus, Alice Coltrane, and much much more. Can you dig?",
+        followerIds: [1, 2],
         likerIds: [2]
       }
     },
@@ -72,37 +72,37 @@
         id: 21,
         title: "BLOOD.",
         album_id: 41,
-        likerIds: [1. 2. 3]
+        likerIds: [1, 2, 3]
       },
       22: {
         id: 22,
         title: "DNA.",
         album_id: 41,
-        likerIds: [1. 2. 3]
+        likerIds: [1, 2, 3]
       },
       23: {
         id: 23,
         title: "YAH.",
         album_id: 41,
-        likerIds: [1. 2. 3]
+        likerIds: [1, 2, 3]
       },
       24: {
         id: 24,
         title: "ELEMENT.",
         album_id: 41,
-        likerIds: [1. 2. 3]
+        likerIds: [1, 2, 3]
       },
       25: {
         id: 25,
         title: "FEEL.",
         album_id: 41,
-        likerIds: [1. 2. 3]
+        likerIds: [1, 2, 3]
       },
       26: {
         id: 26,
         title: "HUMBLE.",
         album_id: 41,
-        likerIds: [1. 2. 3]
+        likerIds: [1, 2, 3]
       }
     },
     artists: {
@@ -114,32 +114,32 @@
       },
       32: {
         id: 32,
-        name: "Solange Knowles"
-        followerIds: [1, 2]
+        name: "Solange Knowles",
+        followerIds: [1, 2],
         biography: "Solange Piaget Knowles, also known mononymously as Solange, is an American singer, songwriter, record producer, performance artist, and actress..."
       },
       33: {
         id: 33,
-        name: "Matmos"
-        followerIds: [1]
+        name: "Matmos",
+        followerIds: [1],
         biography: "Matmos is an experimental electronic music duo originally from San Francisco but now residing in Baltimore. M. C. Schmidt and Drew Daniel are the core members, but they frequently include other artists on their records and in their performances, including notably J Lesser..."
       },
       34: {
         id: 34,
-        name: "Alice Coltrane"
-        followerIds: [3]
+        name: "Alice Coltrane",
+        followerIds: [3],
         biography: "Alice Coltrane, also known by her adopted Sanskrit name Turiyasangitananda or Turiya Alice Coltrane, was an American jazz musician and composer, and in her later years a swamini..."
       },
       35: {
         id: 35,
-        name: "Flying Lotus"
-        followerIds: [1, 2, 3]
+        name: "Flying Lotus",
+        followerIds: [1, 2, 3],
         biography: "Steven Ellison, known by his stage name Flying Lotus or sometimes FlyLo, is an American record producer, musician, DJ, filmmaker, and rapper from Los Angeles, California. He is also the founder of the record label Brainfeeder..."
       },
       36: {
         id: 36,
-        name: "Beyonce"
-        followerIds: [1, 2, 3]
+        name: "Beyonce",
+        followerIds: [1, 2, 3],
         biography: "Beyoncé Giselle Knowles-Carter is an American singer, songwriter, record producer, dancer, and actress. Born and raised in Houston, Texas, Beyoncé performed in various singing and dancing competitions as a child..."
       }
     },
