@@ -11,4 +11,4 @@ Welcome to the Sosofly wiki!
 [2]: https://github.com/isaac-owens/Sosofly/wiki/Database-Schema
 [Sample State][3]
 
-[3]: 
+[3]: https://github.com/isaac-owens/Sosofly/wiki/Sample-State
