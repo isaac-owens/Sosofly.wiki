@@ -33,6 +33,7 @@ column name | data type | options
 ---|---|---
 `id`|integer|primary key
 `name`|string|null: false
+`biography`|text|optional: true
 `created_at`|datetime
 `updated_at`|datetime
 
