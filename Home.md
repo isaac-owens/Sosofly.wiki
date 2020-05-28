@@ -20,4 +20,4 @@ Welcome to the Sosofly wiki!
 
 [Frontend Routes][5]
 
-[5]:
+[5]: https://github.com/isaac-owens/Sosofly/wiki/Frontend-Routes
