@@ -4,8 +4,10 @@ API Endpoints
 
 ## `Users`
 
-* `GET /api/users/:id` --> display user profile
+* `GET /api/users` --> returns users for user search
 * `POST /api/users` --> sign up new user
+* `SHOW /api/users/:id` --> display user profile
+* `PATCH /api/users/:id` --> edit user profile
 
 ## `Sessions`
 
@@ -14,13 +16,44 @@ API Endpoints
 
 ## `Playlists`
 
-* `GET /api/playlists` --> returns playlists
-* `POST /api/playlists` --> create a new playlist
-* `PATCH /api/playlists` --> edit a playlist
+* `GET /api/playlists/:playlist_id/tracks --> get a playlist's tracks
+* `GET /api/playlists/:playlist_id --> get a playlist
+* `GET /api/users/:user_id/playlists --> get a user's playlists
+* `POST /api/users/:user_id/playlists` --> create a new playlist
+* `POST /api/playlists/:playlist_id` --> add tracks to playlist
+* `PUT /api/playlists/:playlist_id/tracks` --> reorder or replace a playlist's tracks
+* `PUT /api/playlists/:playlist_id` --> update a playlist's details
 * `DELETE /api/playlists` --> remove a playlist
+* `DELETE /api/playlists/:playlist_id/tracks --> remove a track from a playlist
 * `SHOW /api/playlist/:id` --> renders playlist show page
+
+
+## `Tracks`
+
+* `GET /api/tracks --> get tracks for search
+* `GET /api/tracks/:id --> get a track
 
 ## `Albums`
 
-* `SHOW /api/album/:id` --> renders album show page
+* `GET /api/albums --> get albums for search
+* `GET /api/albums/:id/tracks --> get an album's tracks
+* `SHOW /api/album/:id` --> album show page
 
+## `Artists`
+
+* `GET /api/artists --> returns artists for search
+* `SHOW /api/artist/:id` --> artist show page
+
+## `Likes`
+
+* `POST /api/playlists/:playlist_id/likes --> like a playlist
+* `DELETE /api/playlists/:playlist_id/likes --> unlike a playlist
+* `POST /api/albums/:album_id/likes --> like an album
+* `DELETE /api/albums/:album_id/likes --> unlike an album
+* `POST /api/tracks/:track_id/likes --> like a track
+* `DELETE /api/tracks/:track_id/likes --> unlike a track
+
+## `Follows`
+
+* `POST /api/artists/:artist_id/follows --> follow an artist
+* `DELETE /api/artists/:artist_id/follows --> unfollow an artist
