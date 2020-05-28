@@ -12,3 +12,9 @@ Welcome to the Sosofly wiki!
 [Sample State][3]
 
 [3]: https://github.com/isaac-owens/Sosofly/wiki/Sample-State
+
+[Backend Routes][4]
+[4]: 
+
+[Frontend Routes][5]
+[5]:
