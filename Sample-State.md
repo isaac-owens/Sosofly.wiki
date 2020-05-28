@@ -6,31 +6,31 @@
         id: 1,
         username: "isaac_owens832",
         createdPlaylistsIds: [11, 12],
-        likedSongsIds: [21, 34, 23, 22, 37, 25, 26, 29], 
-        likedAlbumIds: [41, 42, 43] 
+        likedSongIds: [21, 34, 23, 22, 37, 25, 26, 29], 
+        likedAlbumIds: [41, 42, 43],
+        likedPlaylistIds: [12],  # Playlists current user is following 
         followerIds: [2, 3],  # Users following current user
-        followedArtistsIds: [31, 36],  # Artists current user is following
-        followedPlaylists: [12]  # Playlists current user is following
+        followedArtistIds: [31, 36],  # Artists current user is following
       },
       2: {
         id: 2,
         username: "hunter_2",
         createdPlaylistsIds: [13],
-        likedSongsIds: [25,29, 31, 35, 32, 33],
-        likedAlbumIds: [42]
+        likedSongIds: [25,29, 31, 35, 32, 33],
+        likedAlbumIds: [42],
+        likedPlaylistIds: [],
         followerIds: [1, 3],
-        followedArtistsIds: [32],
-        followedPlaylists: []
+        followedArtistIds: [32],
       },
       3: {
         id: 3,
         username: "test_2020",
-        createdPlaylistsIds: [14],
-        likedSongsIds: [23, 22, 30, 29, 28, 21, 33, 35],
+        createdPlaylistIds: [14],
+        likedSongIds: [23, 22, 30, 29, 28, 21, 33, 35],
         likedAlbumIds: [43, 41]
+        likedPlaylistIds: [13, 14],
         followerIds: [1, 2],
-        followedArtistsIds: [33, 35],
-        followedPlaylists: [13, 14]
+        followedArtistIds: [33, 35]
       }
     },
     playlists: {
