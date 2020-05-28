@@ -7,9 +7,12 @@
 * New users can sign up
 * Successful sign up automatically signs in user
 * User can sign in/ sign out
-* User cannot create playlists, follow/unfollow, like/unlike unless logged in
-* User can create playlists, follow/unfollow, like/unlike if logged in
-* If not logged in, attempt to create playlists, follow/unfollow, like/unlike will prompt user to sign in
+* If logged out, user cannot 
+  * access library 
+  * create playlists
+  * follow, 
+  * like 
+* If logged out, logged in actions will prompt user to redirect to sign in/ sign up page
 * Demo User 
 
 ***
@@ -25,18 +28,16 @@
 ***
 
 ### Search (2 Days)
-* Find a playlist from user playlist collection
-* Find other users
-* Find playlists in other users' playlist collection
-* Find song by artist, track name, or album
-* Find curated playlists based on genre
+* Find user profiles by username
+* Find artist, track, or album
+* Find curated playlists by genre
 
 ***
 
 ### Continuous play while navigating site (2.5 Days)
 * Play a song uninterrupted while
   - Using search functionality
-  - Expanding and closing playlist information
+  - Clicking links throughout the app
   - Checking track information from a different song
 * Playbar remains across bottom of screen if music is playing
 * Playbar functionality 
@@ -46,25 +47,27 @@
   - pause, 
   - volume adjust
   - like
-  - follow
+  - now playing
+    - track title
+    - artist
+    - album
+    - album photo
+    - like-song icon
 ***
 
-### Following playlists/Friending users (2 Day)
-* Keep a record of followed users
-* Unfollow a user if following
-* Keep a record of followed playlists
-* Unfollow a user's playlist(s) if following
-* Keep track of users who have followed user's playlists
-* Unfollow an artist if following
+### Following artists (2 Day)
 * Keep a record of followed artists
-* Keep track of users who have followed user
-* Display how many users are following a playlist or artist
+* Unfollow an artist if following
 ***
 
-### Liking Tracks/Albums (1 Day)
+### Liking Tracks/Albums/Playlists (1 Day)
 * Keep a record of tracks user has liked
 * Keep a record of albums user has liked
-* An icon marker will show tracks/albums that are liked when track/album information is displayed
+* Keep a record of playlists user has liked
+* An icon marker will signify tracks/albums/playlists that are liked/not liked 
+* Liking a Track adds it to your liked songs
+* Liking an Album adds it to your library
+* Liking a Playlist adds it to your library
 
 ### Bonus
 * Radio (shuffle play)
@@ -72,5 +75,5 @@
 * Playlist recommendations based on currently playing song
 * Day to Day summary of listening patterns
 * Add auto-fill/debouncing to search functionality
-
+* Drag and Drop playlist reordering
 ***
