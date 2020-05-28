@@ -9,7 +9,7 @@ API Endpoints
 * `SHOW /api/users/:id` --> display user profile
 * `PATCH /api/users/:id` --> edit user profile
 
-## `Sessions`
+## `Session`
 
 * `POST /api/session` --> login
 * `DELETE /api/session` --> logout
