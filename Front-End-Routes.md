@@ -28,18 +28,28 @@
 #### `/playlist/:playlist_id`
   * < `PlaylistPage`
     * < `Track`
-#### `/library`
+#### `/library/playlists`
   * < `LikedPlaylistIndex`
-    * < `LikedPlaylistItem`
+    * < `Playlist`
+#### `/library/albums`
+  * < `LikedAlbumIndex`
+    * < `LikedAlbumItem`
 #### `/library/artists`
   * < `FollowedArtistIndex`
     * < `FollowedArtistItem`
+#### `/library/tracks`
+  * < `LikedTrackIndex`
+    * < `Track`
 #### `/search`
   * < `Genre`
 #### `/artist/:artist_id`
   * < `ArtistProfile`
 #### `/user/:user_id`
   * < `UserProfile`
+#### `/login`
+  * < `LoginForm`
+#### `/signup`
+  * < `SignupForm`
 
 
 
