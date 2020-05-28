@@ -44,6 +44,10 @@ API Endpoints
 * `GET /api/artists --> returns artists for search
 * `SHOW /api/artist/:id` --> artist show page
 
+## `Search`
+
+* `GET /api/search` --> get search results filtered by query params
+
 ## `Likes`
 
 * `POST /api/playlists/:playlist_id/likes --> like a playlist
