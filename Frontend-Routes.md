@@ -3,13 +3,21 @@
 * <`Root`
   * <`App`
     * <`HeaderNav`
-      * <`DropDown`
+      * <`UserDropDown`
+      * <Link>
     * ...main component...
     * <`SideBar`
       * <`SideBarNav`
-      * <`Library`
+         * <`Link`
+      * <`PlaylistActions`
+         * <`Link`
+      * <`PlaylistCollection`
+         * <`Link`
     * <`PlayBar`
       * <`NowPlaying`
+      * <`Controls`
+      * <`PlayQueue
+      * <`Volume`
 
 
 ***
@@ -17,39 +25,80 @@
 ## Rendered Routes
 
 ###  `/`
+* When not logged in:
+  * < `Splash`
+* When logged in:
   * < `RecentlyPlayed`
-    * < `Playlist`
+    * < `PlaylistItem`
   * < `Recommended`
-    * < `Playlist`
+    * < `PlaylistItem`
   * < `GenreCollection`
+    * < `GenreItem`
+
+#### `/artist/:artistId`
+  * < `ArtistShowPage`
+    * < `QuickNav`
+      * < `Link`
+      * < `QuickNavDropDown`
+    * < `ArtistAlbums`
+      * < `AlbumItem`
+
+#### `/user/:userId`
+  * < `UserShowPage`
+    * < `QuickNav`
+    * < `UserPlaylists`
+      * <`PlaylistItem`
+
+#### `/genre/:categoryId`
+  * < `GenreShowPage`
     * < `Playlist`
-#### `/genre/:category_id`
-  * < `Genre`
-#### `/playlist/:playlist_id`
-  * < `PlaylistPage`
+
+#### `/playlist/:playlistId`
+  * < `PlaylistShowPage`
     * < `Track`
+
 #### `/library/playlists`
   * < `LikedPlaylistIndex`
-    * < `Playlist`
+    * < `PlaylistItem`
+
 #### `/library/albums`
   * < `LikedAlbumIndex`
-    * < `LikedAlbumItem`
+    * < `AlbumItem`
+
 #### `/library/artists`
   * < `FollowedArtistIndex`
-    * < `FollowedArtistItem`
+    * < `ArtistItem`
+
 #### `/library/tracks`
-  * < `LikedTrackIndex`
+  * < `PlaylistShowPage`
     * < `Track`
+
 #### `/search`
-  * < `Genre`
-#### `/artist/:artist_id`
-  * < `ArtistProfile`
-#### `/user/:user_id`
-  * < `UserProfile`
+  * < `GenreIndex`
+    * < `GenreItem`
+
+#### `/search/:query`
+  * < `TopResult`
+  * < `TopSongs`
+    * < `TrackItem`
+  * < `ArtistSearch`
+    * < `ArtistItem`
+  * < `AlbumSearch`
+    * < `AlbumItem`
+  * < `PlaylistSearch`
+    * < `PlaylistItem`
+  * < `ProfileSearch`
+    * < `ProfileItem`
+  * < `GenreSearch`
+    * < `GenreItem`
+
 #### `/login`
-  * < `LoginForm`
+  * < `LoginFormContainer`
+    * < `SessionForm`
+
 #### `/signup`
-  * < `SignupForm`
+  * < `SignupFormContainer`
+    * < `SessionForm`
 
 
 
