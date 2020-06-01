@@ -5,6 +5,7 @@ column name | data type | options
 `username`|string|null: false, unique: true
 `email`|string|null: false
 `birthdate`|date|null: false
+`gender`|string|null: false
 `password_digest`|string|null: false 
 `session_token`|string|null: false
 `created_at`|datetime
