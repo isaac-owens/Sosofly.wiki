@@ -27,7 +27,7 @@ column name | data type | options
 ---|---|---
 `id`|integer|primary key
 `title`|string|null: false
-`url`|string|null: false
+`aws_url`|string|null: false
 `album_id`|integer|null: false, indexed
 `created_at`|datetime
 `updated_at`|datetime
