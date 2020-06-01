@@ -198,6 +198,7 @@
         category: "Workout",
         playlistIds: [20, 21, 22]
       }
+    }
   },
   ui: {
     modalHidden: true/false
