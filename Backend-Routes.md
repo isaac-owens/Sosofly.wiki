@@ -2,6 +2,9 @@ API Endpoints
 
 ***
 
+## `Root`
+* `GET staticpages/root` --> root page
+
 ## `Users`
 
 * `GET /api/users` --> returns users for user search
