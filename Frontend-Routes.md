@@ -5,7 +5,7 @@
     * <`HeaderNav`
       * <`UserDropDown`
       * <Link>
-    * ...main component...
+    * (...main component...)
     * <`SideBar`
       * <`SideBarNav`
          * <`Link`
@@ -22,11 +22,12 @@
 
 ***
 
-## Rendered Routes
+## (...main component...) rendered routes and components
 
 ###  `/`
 * When not logged in:
   * < `Splash`
+    
 * When logged in:
   * < `RecentlyPlayed`
     * < `PlaylistItem`
