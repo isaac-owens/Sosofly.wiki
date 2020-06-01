@@ -4,6 +4,7 @@ column name | data type | options
 `id` | integer|primary key
 `username`|string|null: false, unique: true
 `email`|string|null: false
+`birthdate`|date|null: false
 `password_digest`|string|null: false 
 `session_token`|string|null: false
 `created_at`|datetime
@@ -14,6 +15,7 @@ column name | data type | options
 ---|---|---
 `id`|integer|primary key
 `creator_id`|integer|null: false, indexed
+`genre_id|integer|optional: true, indexed
 `title`|string|null: false
 `description`|text|optional: true
 `created_at`|datetime
@@ -46,6 +48,12 @@ column name | data type | options
 `year`|integer|optional: true
 `created_at`|datetime
 `updated_at`|datetime
+
+# Genres
+column name | data type | options
+---|---|---
+`id`|integer|primary key
+`category`|string|null: false
 
 # Likes
 column name | data type | options
