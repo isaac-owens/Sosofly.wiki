@@ -185,6 +185,19 @@
         likerIds: [1, 3]
       }
     }
+    genres: {
+      1: {
+        category: "Hip-Hop",
+        playlistIds: [14, 15, 16]
+      },
+      2: {
+        category: "Rock and Roll",
+        playlistIds: [17, 18, 19]
+      }
+      3: {
+        category: "Workout",
+        playlistIds: [20, 21, 22]
+      }
   },
   ui: {
     modalHidden: true/false
