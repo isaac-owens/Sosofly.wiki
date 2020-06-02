@@ -2,39 +2,65 @@
 
 * <`Root`
   * <`App`
-    * <`HeaderNav`
-      * <`UserDropDown`
-      * <`Link`
     * (...main component...)
-    * <`SideBar`
-      * <`SideBarNav`
-         * <`Link`
-      * <`PlaylistActions`
-         * <`Link`
-      * <`PlaylistCollection`
-         * <`Link`
-    * <`PlayBar`
-      * <`NowPlaying`
-      * <`Controls`
-      * <`PlayQueue
-      * <`Volume`
-
-
 ***
 
-## (...main component...) rendered routes and components
+## (...main component...) rendered Route components
 
 ###  `/`
 * When not logged in:
   * < `Splash`
-    
+
+### `/account`
+* <`AccountHeaderNav`
+  * <`UserDropDown`
+    *`Link`
+  * <Route component={overview/profile}
+* <`AccountSideBar`
+* <`AccountFooterNav`
+
+### `/account/profile`
+* <`AccountEditForm`
+
+### `/account/overview`
+* <`AccountOverview`
+
+### `/webplayer`
 * When logged in:
+  * <`HeaderNav`
+    * <`UserDropDown`
+      * < `Link`
   * < `RecentlyPlayed`
-    * < `PlaylistItem`
-  * < `Recommended`
-    * < `PlaylistItem`
-  * < `GenreCollection`
-    * < `GenreItem`
+      * < `PlaylistItem`
+    * < `Recommended`
+      * < `PlaylistItem`
+    * < `GenreCollection`
+      * < `GenreItem`
+  * <`SideBar`
+        * <`SideBarNav`
+           * <`Link`
+        * <`PlaylistActions`
+           * <`Link`
+        * <`PlaylistCollection`
+           * <`Link`
+      * <`PlayBar`
+        * <`NowPlaying`
+        * <`Controls`
+        * <`PlayQueue
+        * <`Volume`
+    
+* When NOT logged in:
+  * <`HeaderNav`
+    * <`Link`
+  * <`GenreCollection`
+    <`GenreItem`
+  * <`SideBar`
+        * <`SideBarNav`
+           * <`Link`
+        * <`PlaylistActions`
+           * <`Link`
+* <`FooterLink`
+  * <`Link`
 
 #### `/artist/:artistId`
   * < `ArtistShowPage`
