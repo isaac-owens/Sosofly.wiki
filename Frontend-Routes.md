@@ -4,7 +4,7 @@
   * <`App`
     * <`HeaderNav`
       * <`UserDropDown`
-      * <Link>
+      * <`Link`
     * (...main component...)
     * <`SideBar`
       * <`SideBarNav`
