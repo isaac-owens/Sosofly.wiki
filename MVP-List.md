@@ -3,21 +3,27 @@
 
 ----------
 
-### Basic User Authorization (.5 Day)
+### Basic User Authorization (2 Days)
+* Users can sign in/ sign out from Splash page
+* Users can sign in/ sign out from webplayer
 * New users can sign up
-* Successful sign up automatically signs in user
-* User can sign in/ sign out
+* Upon successful sign up/ sign in:
+  * User is logged in
+  * User is redirected to account page/ webplayer
 * If logged out, user cannot 
   * access library 
   * create playlists
   * follow, 
   * like 
-* If logged out, logged in actions will prompt user to redirect to sign in/ sign up page
+* webplayer logged in actions will prompt user to redirect to sign in/ sign up page
+* Unsuccessful sign in flashes error message(s)
+* Unsuccessful sign up flashes error message(s)
+
 * Demo User 
 
 ***
 
-### Song/Playlist CRUD (1.5 Days)
+### Song/Playlist CRUD (3 Days)
 * Add a song to user playlist 
 * Remove a song from user playlist
 * Edit playlist name 
