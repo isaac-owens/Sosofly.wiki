@@ -62,7 +62,7 @@
 * <`FooterLink`
   * <`Link`
 
-#### `/artist/:artistId`
+#### `webplayer/artist/:artistId`
   * < `ArtistShowPage`
     * < `QuickNav`
       * < `Link`
@@ -70,41 +70,41 @@
     * < `ArtistAlbums`
       * < `AlbumItem`
 
-#### `/user/:userId`
+#### `webplayer/user/:userId`
   * < `UserShowPage`
     * < `QuickNav`
     * < `UserPlaylists`
       * <`PlaylistItem`
 
-#### `/genre/:categoryId`
+#### `webplayer/genre/:categoryId`
   * < `GenreShowPage`
     * < `Playlist`
 
-#### `/playlist/:playlistId`
+#### `webplayer/playlist/:playlistId`
   * < `PlaylistShowPage`
     * < `Track`
 
-#### `/library/playlists`
+#### `webplayer/library/playlists`
   * < `LikedPlaylistIndex`
     * < `PlaylistItem`
 
-#### `/library/albums`
+#### `webplayer/library/albums`
   * < `LikedAlbumIndex`
     * < `AlbumItem`
 
-#### `/library/artists`
+#### `webplayer/library/artists`
   * < `FollowedArtistIndex`
     * < `ArtistItem`
 
-#### `/library/tracks`
+#### `webplayer/library/tracks`
   * < `PlaylistShowPage`
     * < `Track`
 
-#### `/search`
+#### `webplayer/search`
   * < `GenreIndex`
     * < `GenreItem`
 
-#### `/search/:query`
+#### `webplayer/search/:query`
   * < `TopResult`
   * < `TopSongs`
     * < `TrackItem`
