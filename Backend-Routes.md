@@ -19,9 +19,9 @@ API Endpoints
 
 ## `Playlists`
 
-* `GET /api/playlists/:playlist_id/tracks --> get a playlist's tracks
-* `GET /api/playlists/:playlist_id --> get a playlist
-* `GET /api/users/:user_id/playlists --> get a user's playlists
+* `GET /api/playlists/:playlist_id/tracks` --> get a playlist's tracks
+* `GET /api/playlists/:playlist_id` --> get a playlist
+* `GET /api/users/:user_id/playlists` --> get a user's playlists
 * `POST /api/users/:user_id/playlists` --> create a new playlist
 * `POST /api/playlists/:playlist_id` --> add tracks to playlist
 * `PUT /api/playlists/:playlist_id/tracks` --> reorder or replace a playlist's tracks
