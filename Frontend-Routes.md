@@ -30,7 +30,8 @@
   * <`HeaderNav`
     * <`UserDropDown`
       * < `Link`
-  * < `RecentlyPlayed`
+  * <`WebplayerMainContent`
+    * < `RecentlyPlayed`
       * < `PlaylistItem`
     * < `Recommended`
       * < `PlaylistItem`
@@ -43,23 +44,23 @@
          * <`Link`
       * <`PlaylistCollection`
          * <`Link`
-      * <`PlayBar`
-        * <`NowPlaying`
-        * <`Controls`
-        * <`PlayQueue
-        * <`Volume`
+  * <`PlayBar`
+    * <`PlayerControlsLeft`
+    * <`PlayerControlsCenter`
+    * <`PlayerControlsRight`
     
 * When NOT logged in:
   * <`HeaderNav`
     * <`Link`
-  * <`GenreCollection`
-    <`GenreItem`
+  * <`WebplayerMainContent`
+    * <`GenreCollection`
+      * <`GenreItem`
   * <`SideBar`
-        * <`SideBarNav`
-           * <`Link`
-        * <`PlaylistActions`
-           * <`Link`
-* <`FooterLink`
+    * <`SideBarNav`
+      * <`Link`
+    * <`PlaylistActions`
+      * <`Link`
+* <`FooterBarLink`
   * <`Link`
 
 #### `webplayer/artist/:artistId`
