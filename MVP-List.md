@@ -26,7 +26,7 @@
 ### Song/Playlist CRUD (3 Days)
 * Add a song to user playlist 
 * Remove a song from user playlist
-* Edit playlist name 
+* Edit playlist name/description 
 * Edit playlist order
 * Add a new playlist to user playlist collection
 * Remove entire playlist from playlist collection
