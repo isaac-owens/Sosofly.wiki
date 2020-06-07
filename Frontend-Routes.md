@@ -37,12 +37,12 @@
     * < `GenreCollection`
       * < `GenreItem`
   * <`SideBar`
-        * <`SideBarNav`
-           * <`Link`
-        * <`PlaylistActions`
-           * <`Link`
-        * <`PlaylistCollection`
-           * <`Link`
+      * <`SideBarNav`
+         * <`Link`
+      * <`PlaylistActions`
+         * <`Link`
+      * <`PlaylistCollection`
+         * <`Link`
       * <`PlayBar`
         * <`NowPlaying`
         * <`Controls`
