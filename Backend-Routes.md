@@ -27,7 +27,7 @@ API Endpoints
 * `PUT /api/playlists/:playlist_id/tracks` --> reorder or replace a playlist's tracks
 * `PUT /api/playlists/:playlist_id` --> update a playlist's details
 * `DELETE /api/playlists/:playlist_id` --> remove a playlist
-* `DELETE /api/playlists/:playlist_id/tracks --> remove a track from a playlist
+* `DELETE /api/playlists/:playlist_id/tracks` --> remove a track from a playlist
 * `SHOW /api/playlist/:id` --> renders playlist show page
 
 
