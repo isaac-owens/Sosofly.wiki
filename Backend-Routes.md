@@ -33,18 +33,18 @@ API Endpoints
 
 ## `Tracks`
 
-* `GET /api/tracks --> get tracks for search
-* `GET /api/tracks/:id --> get a track
+* `GET /api/tracks` --> get tracks for search
+* `GET /api/tracks/:id` --> get a track
 
 ## `Albums`
 
-* `GET /api/albums --> get albums for search
-* `GET /api/albums/:id/tracks --> get an album's tracks
+* `GET /api/albums` --> get albums for search
+* `GET /api/albums/:id/tracks` --> get an album's tracks
 * `SHOW /api/album/:id` --> album show page
 
 ## `Artists`
 
-* `GET /api/artists --> returns artists for search
+* `GET /api/artists` --> returns artists for search
 * `SHOW /api/artist/:id` --> artist show page
 
 ## `Search`
@@ -53,14 +53,14 @@ API Endpoints
 
 ## `Likes`
 
-* `POST /api/playlists/:playlist_id/likes --> like a playlist
-* `DELETE /api/playlists/:playlist_id/likes --> unlike a playlist
-* `POST /api/albums/:album_id/likes --> like an album
-* `DELETE /api/albums/:album_id/likes --> unlike an album
-* `POST /api/tracks/:track_id/likes --> like a track
-* `DELETE /api/tracks/:track_id/likes --> unlike a track
+* `POST /api/playlists/:playlist_id/likes` --> like a playlist
+* `DELETE /api/playlists/:playlist_id/likes` --> unlike a playlist
+* `POST /api/albums/:album_id/likes` --> like an album
+* `DELETE /api/albums/:album_id/likes` --> unlike an album
+* `POST /api/tracks/:track_id/likes` --> like a track
+* `DELETE /api/tracks/:track_id/likes` --> unlike a track
 
 ## `Follows`
 
-* `POST /api/artists/:artist_id/follows --> follow an artist
-* `DELETE /api/artists/:artist_id/follows --> unfollow an artist
+* `POST /api/artists/:artist_id/follows` --> follow an artist
+* `DELETE /api/artists/:artist_id/follows` --> unfollow an artist
