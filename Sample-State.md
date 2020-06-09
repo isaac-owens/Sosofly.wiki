@@ -201,7 +201,7 @@
     }
   },
   ui: {
-    modalHidden: true/false
+    modal: null
   },
   errors: {
     login: ["Invalid password/username"],
